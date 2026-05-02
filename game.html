@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+<div class="box">
+    <h1>🎮 HTML & JS Quiz Game</h1>
+
+    <div id="question">Loading...</div>
+
+    <button onclick="answer(0)" id="a0"></button>
+    <button onclick="answer(1)" id="a1"></button>
+    <button onclick="answer(2)" id="a2"></button>
+
+    <button onclick="next()">Next Question</button>
+
+    <p id="result"></p>
+    <p id="score">Score: 0</p>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
